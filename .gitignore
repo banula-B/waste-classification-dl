@@ -11,8 +11,7 @@ venv/
 .env
 
 # Dataset
-data/raw/
-data/processed/
+dataset/
 
 # Trained models
 models/*.keras
